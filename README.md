@@ -2,7 +2,7 @@
 
 **Reference**
 Hugo Morão,
-An Economic Policy Uncertainty Index for Portugal,
+An economic policy uncertainty index for Portugal,
 International Economics, August 2024, https://doi.org/10.1016/j.inteco.2024.100481
 
 ## Content
