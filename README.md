@@ -1,4 +1,4 @@
-# EPU index for Portugal
+# Economic policy uncertainty index for Portugal
 
 **Reference**
 Hugo Morão,
