@@ -17,7 +17,7 @@ This approach measures the frequency of news articles containing keywords from t
 as "incerteza", "instabilidade", "indefinição", "imprevisibilidade", "inseguraça", "risco", and "dúvida".
 
 Additionally, the article must have a word count exceeding 99 but not surpassing 2000 words.
-Articles that are summaries of news, corporate digests, calendar of events, rankings-based content, routine general and market/financial news , news
+Articles that are summaries of news, corporate digests, calendar of events, rankings-based content, routine general and market/financial news, news
 agency materials, letters, headline-only content, personal announcements, contract tenders,
 obituaries, TV/Radio listings are excluded to ensure that only relevant articles are selected.
 
