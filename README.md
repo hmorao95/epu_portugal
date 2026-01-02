@@ -20,10 +20,3 @@ Additionally, the article must have a word count exceeding 99 but not surpassing
 Articles that are summaries of news, corporate digests, calendar of events, rankings-based content, routine general and market/financial news, news
 agency materials, letters, headline-only content, personal announcements, contract tenders,
 obituaries, TV/Radio listings are excluded to ensure that only relevant articles are selected.
-
-## Content
-`sources.csv` includes the media sources used to build the index, accompanied by their respective start `from` and `end` dates.
-
-## Changelog
-1. Oct/24 update - Some words with high false positive potential were removed from the index. 
-1. Nov/24 update - Added a version of the index calculated using a MA(3). 
