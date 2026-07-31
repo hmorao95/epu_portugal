@@ -1,0 +1,7 @@
+{
+ "type": "index",
+ "languages": ["Portuguese"],
+ "regions": ["Portugal"],
+ "interval": "Monthly",
+ "search_text": "wc>99 AND wc<2000 AND (economi* AND (parlamento OR assembleia da republica OR govern* OR ministério das finanças OR comissão europeia OR défice OR orçament* OR (o OR de OR do OR um OR por OR este OR esse OR aquele) w/1 imposto$1 OR legisla* OR regula* OR burocracia* OR lei OR leis) AND (incert* OR instabil* OR indefini* OR indecis* OR imprev?si* OR inseguran* OR dúvida* OR risco$1)) NOT ns=(nsum OR ncdig OR ncal OR nran OR nrmf OR nnam OR niex OR nedc OR nhoc OR npdn OR nrgn OR nhrd OR nlet OR nrgn OR nhrd OR nlet OR nrgn OR nhrd OR nlet)"
+}

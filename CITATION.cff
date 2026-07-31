@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this index or dataset, please cite the companion paper below."
+title: "An Economic Policy Uncertainty (EPU) Index for Portugal"
+abstract: >-
+  A search-based Economic Policy Uncertainty (EPU) index for Portugal,
+  constructed following Baker, Bloom, and Davis (2016) by measuring the
+  frequency of news articles jointly referencing the economy, the policy-making
+  process, and uncertainty.
+type: dataset
+authors:
+  - family-names: "Morão"
+    given-names: "Hugo"
+license: CC-BY-4.0
+keywords:
+  - economic policy uncertainty
+  - EPU
+  - Portugal
+  - macroeconomics
+  - text mining
+preferred-citation:
+  type: article
+  title: "An economic policy uncertainty index for Portugal"
+  authors:
+    - family-names: "Morão"
+      given-names: "Hugo"
+  journal: "International Economics"
+  volume: 178
+  year: 2024
+  month: 8
+  article-number: 100481
+  issn: "2110-7017"
+  doi: "10.1016/j.inteco.2024.100481"
+  url: "https://doi.org/10.1016/j.inteco.2024.100481"
