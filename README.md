@@ -35,7 +35,7 @@ epu_portugal/
 │   ├── raw/
 │   │   └── num_hits.csv # raw monthly article counts per source (index numerator and denominator)
 │   └── processed/
-│       ├── index.csv    # computed EPU index (long form, four series)
+│       ├── index.csv    # computed EPU index (two series)
 │       ├── index.xlsx   # computed EPU index (spreadsheet)
 │       └── epuptindex_data.xlsx  # frozen dataset published with Morão (2024), incl. events sheet
 ├── docs/
@@ -85,8 +85,6 @@ The index is built in three stages, moving left to right through the folders abo
 | Column | Description |
 | --- | --- |
 | `year`, `month` | Period of the observation. |
-| `unstandardized` | Aggregate scaled article frequency, equal source weighting. |
-| `unstandardized weighted` | Aggregate scaled article frequency, weighted by source `importance`. |
 | `standardized` | Standardized (mean/standard-deviation normalized) EPU index, equal weighting. |
 | `standardized weighted` | Standardized EPU index, weighted by source `importance`. |
 
